@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "9G83JMENB6.com.tabsapp.app",
+        "appIDs": ["9G83JMENB6.com.tabsapp.app"],
+        "paths": ["/tabs-app-site/join/*"],
+        "components": [
+          { "/": "/tabs-app-site/join/*" }
+        ]
+      }
+    ]
+  }
+}
